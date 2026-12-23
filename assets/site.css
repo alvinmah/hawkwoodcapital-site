@@ -1467,3 +1467,4 @@ ul.ui-tabs-nav>li.ui-state-active>a:hover{color:var(--black)!important;backgroun
 .news-item .meta_created-date{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#777;margin:0 0 12px}
 /* About: four figures */
 @media (min-width:768px){.highlight-numbers.hw-4 td{width:25%}}
+.hw-attrib{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#777;margin:-4px 0 20px}
