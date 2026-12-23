@@ -1473,3 +1473,9 @@ body.sui-sf-sitetree-homepage .block-block_video-vimeo .block-block_video-wrappe
 @media only screen and (min-width:1380px){body.sui-sf-sitetree-homepage .block-block_video-vimeo .block-block_video-wrapper{background-position:0 -255px}}
 .hw-video-wait .block-block_video-iframe{opacity:0;transition:opacity .3s ease}
 .hw-video-wait.hw-video-on .block-block_video-iframe{opacity:1}
+/* menu button sized to match hawkwoodsecurities.ca: 34px wide, 2px lines, 7px gaps */
+.navbar .navbar-btn.navbar-toggle{gap:7px;padding-top:16px;padding-bottom:15px}
+.navbar .navbar-btn.navbar-toggle .icon-bar{width:34px;height:2px;margin-top:0}
+.navbar .navbar-btn.navbar-toggle>.icon-bar:nth-child(1){top:9px}
+.navbar .navbar-btn.navbar-toggle>.icon-bar:nth-child(3){top:-9px}
+.navbar .navbar-btn.navbar-toggle.collapsed>.icon-bar{top:unset}
