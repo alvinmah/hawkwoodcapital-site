@@ -1468,3 +1468,8 @@ ul.ui-tabs-nav>li.ui-state-active>a:hover{color:var(--black)!important;backgroun
 /* About: four figures */
 @media (min-width:768px){.highlight-numbers.hw-4 td{width:25%}}
 .hw-attrib{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#777;margin:-4px 0 20px}
+/* home video: still frame shown at once, video fades in over it */
+body.sui-sf-sitetree-homepage .block-block_video-vimeo .block-block_video-wrapper{background:#1b1b1b url("https://i.vimeocdn.com/video/1980907919-c79102251016f56ff43427bab139d2bbfb6ddfa369a216cd75e40fa66302931d-d_1280?region=us") 0 0/100% auto no-repeat}
+@media only screen and (min-width:1380px){body.sui-sf-sitetree-homepage .block-block_video-vimeo .block-block_video-wrapper{background-position:0 -255px}}
+.hw-video-wait .block-block_video-iframe{opacity:0;transition:opacity .6s ease}
+.hw-video-wait.hw-video-on .block-block_video-iframe{opacity:1}
