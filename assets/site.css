@@ -1457,3 +1457,6 @@ ul.ui-tabs-nav>li.ui-state-active>a:hover{color:var(--black)!important;backgroun
 .hw-notice p:last-child{margin-bottom:0}
 .hw-notice a{text-decoration:underline}
 @media (max-width:1140px){.hw-notice{margin:24px 16px}}
+/* header wordmark sized to match hawkwoodsecurities.ca */
+.site-header img{width:200px;max-width:200px;min-width:0;height:auto}
+@media (max-width:640px){.site-header img{width:170px;max-width:170px}}
