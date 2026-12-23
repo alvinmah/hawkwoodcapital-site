@@ -20,7 +20,7 @@
 
   /* Header shadow once the page is scrolled, headline highlight, animated figures */
   var header = document.querySelector('.page-header-wrapper');
-  var highlight = document.querySelector('.highlightText > strong');
+  var highlights = all('.highlightText > strong');
   var figures = document.querySelector('.highlight-numbers');
   var counted = false;
   function countUp() {
@@ -39,7 +39,7 @@
   }
   function onScroll() {
     if (header) header.classList.toggle('sticky-header', window.pageYOffset >= 1);
-    if (highlight) highlight.classList.toggle('scroll-highlight-transition', inView(highlight));
+    highlights.forEach(function (h) { h.classList.toggle('scroll-highlight-transition', inView(h)); });
     if (figures) {
       if (inView(figures)) {
         if (!counted) { counted = true; countUp(); }
